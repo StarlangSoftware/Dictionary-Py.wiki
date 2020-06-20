@@ -7,9 +7,11 @@
 Dictionary is used in order to load Turkish dictionary or a domain specific dictionary. In addition, misspelled words and the true forms of the misspelled words can also be loaded.
 
 To load the Turkish dictionary and the misspelled words dictionary,
+
 	a = TxtDictionary()
 	
 To load the domain specific dictionary and the misspelled words dictionary,
+
 	TxtDictionary(self, fileName=None, misspelledFileName=None)
 
 And to see if the dictionary involves a specific word, getWord is used.
