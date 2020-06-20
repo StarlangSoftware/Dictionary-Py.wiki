@@ -4,45 +4,42 @@
 
 ## TxtDictionary
 
-Bir alana özgü veya Türkçe sözlüğü yüklemek için kullanılır. Ayrıca yanlış yazılmış
-kelimeler ve yanlış yazılmış kelimelerin doğru formları da yüklenebilir.
+Dictionary is used in order to load Turkish dictionary or a domain specific dictionary. In addition, misspelled words and the true forms of the misspelled words can also be loaded.
 
-Türkçe sözlüğü ve yazım yanlışları sözlüğünü yüklemek için
-
+To load the Turkish dictionary and the misspelled words dictionary,
 	a = TxtDictionary()
 	
-Alana özgü sözlüğü ve yazım yanlışı sözlüğünü yüklemek için
-
+To load the domain specific dictionary and the misspelled words dictionary,
 	TxtDictionary(self, fileName=None, misspelledFileName=None)
 
-Belirli bir sözcüğün sözlükte olup olmadığı,
+And to see if the dictionary involves a specific word, getWord is used.
 
 	getWord(self, name: str) -> Word
 
 ## TxtWord
 
-Sözlükteki kelimelerin özellikleri TxtWord sınıfının, isim olup olmadıkları
+The word features: To see whether the TxtWord class of the dictionary is a noun or not,
 
 	isNominal(self) -> bool
 
-sıfat olup olmadıkları,
+To see whether it is an adjective,
 
 	isAdjective(self) -> bool
 
-bileşik isim olup olmadıkları
+To see whether it is a portmanteau word,
 
 	isPortmanteau(self) -> bool
 
-ünlü uyumuna uyup uymadıkları
+To see whether it obeys vowel harmony,
 
 	notObeysVowelHarmonyDuringAgglutination(self) -> bool
 
-ek aldıklarında yumuşayıp yumuşamadıkları
+And, to see whether it softens when it get affixes, the following is used.
 
 	rootSoftenDuringSuffixation(self) -> bool
 
 ## SyllableList
 
-Kelimeyi hecelerine ayırmak için de SyllableList sınıfı kullanılır.
+To syllabify the word, SyllableList class is used.
 
 	SyllableList(self, word: str)
